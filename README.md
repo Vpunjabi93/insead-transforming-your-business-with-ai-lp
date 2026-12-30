@@ -16,7 +16,6 @@ Single-file landing page prototype for Transforming Your Business with AI, an IN
 - The form does not submit anywhere; it only validates and shows a thank-you message.
 - Application deadline and EMI availability are not stated in the TimesPro brochure; confirm before go-live.
 - The sample certificate is a placeholder until INSEAD shares the file.
-- The TimesPro logo is the dark version; swap in the colour logo when available.
 - INSEAD Communications approval is required before any public use of INSEAD marks.
 
 ## Hosting
