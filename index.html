@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INSEAD Transforming Your Business with AI – Landing page prototype</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="Prototype landing page for INSEAD Transforming Your Business with AI, a five-week online executive education programme on AI strategy, governance and generative AI for managers, marketed in India by TimesPro. Visitors read the overview, curriculum, faculty, faculty videos, dates and fee, FAQs, and fill an enquiry form. White and INSEAD green design set in Roboto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: INSEAD Executive Education – warm, formal, inviting; British English, sentence case.
+   SYSTEM: mirrors INSEAD's own online programme pages – grey page, centred shell, banner hero with an overlaid light title,
+   pale green tab bar, white two-column cards with soft shadows, black headings, a sticky sidebar, a charcoal dates band
+   and a green gradient enquiry band. Roboto only; September green #00684B for actions and accents. Full circles only. */
+:root{color-scheme:light;--ink:#1C2629;--body:#3C4448;--mut:#686E71;--g:#00684B;--line:#DFE6EA;--page:#F2F4F5;--shell:#F5F7F7;--sub:#E7F1ED;--sh:0 5px 15px rgba(0,0,0,.08);--sh2:0 10px 28px rgba(0,0,0,.12);--card:#fff;--tint:#E9F4EA;--tint2:#D7EAD9;--bg:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--page);color:var(--body);font:16px/1.5 Roboto,"Helvetica Neue",Arial,sans-serif;text-align:left;overflow-x:clip}
+h1,h2,h3,h4,h5{margin:0;color:var(--ink);text-wrap:balance}
+p{margin:0 0 1em;max-width:70ch}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #57AF80;outline-offset:3px}
+.arr{width:15px;height:12px;flex:none;display:inline-block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:8px;font:700 16px/1.2 Roboto,sans-serif;text-decoration:none;cursor:pointer;border:0;background:#00684B;color:#fff}
+.btn:hover{background:#005548}
+.btn.white{background:#fff;color:#00684B}.btn.white:hover{background:#E9F4EA}
+.btn.ghost{background:transparent;color:#00684B;box-shadow:inset 0 0 0 1.5px #00684B}.btn.ghost:hover{background:#E9F4EA}
+.tlink{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;color:var(--ink)}.tlink .arr{color:#00684B}.tlink:hover{text-decoration:underline}
+.glink{display:inline-flex;align-items:center;gap:8px;color:#00684B;font-weight:500;text-decoration:none}.glink:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+/* preview-copy disclaimer */
+.pv{background:#1C2629;color:#EFF2F4;font-size:13px;line-height:1.45}
+.pv .in{max-width:1200px;margin:0 auto;padding:8px 40px;display:flex;align-items:center;gap:12px}
+.pv b{flex:none;background:#FED812;color:#1C2629;font-weight:700;border-radius:4px;padding:2px 8px;font-size:12px}
+.pvf{font-size:13px!important;color:#55595B;border-top:1px solid var(--line);padding-top:12px;margin-top:12px!important}.pvf b{color:#1C2629}
+@media(max-width:600px){.pv .in{padding:8px 16px;align-items:flex-start}}
+/* header */
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.top .in{max-width:1200px;margin:0 auto;padding:8px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.top .insead{height:54px;width:auto;display:block}
+.partner{display:flex;align-items:center;gap:14px;color:#55595B;font-size:13px;line-height:1.3}.partner img{height:32px;width:auto;display:block}
+@media(max-width:600px){.top .in{padding:10px 16px}.top .insead{height:54px}.partner span{display:none}.partner img{height:26px}}
+
+.shell{max-width:1200px;margin:0 auto}
+
+/* hero: dark teal taken from INSEAD's banner, banner shown whole, open form in the first fold */
+.hero{background:var(--hb);color:#fff;position:relative;overflow:hidden}
+.hin{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 380px;grid-template-areas:"txt form" "ban form";column-gap:clamp(28px,4vw,56px);padding:clamp(20px,2.4vw,32px) 40px 0;align-items:start}
+.htxt{grid-area:txt;padding-top:8px}
+.hban{grid-area:ban;display:block;width:100%;height:auto;margin-top:18px;align-self:end}
+.hform{grid-area:form;background:#fff;color:var(--body);border-radius:12px;padding:18px 22px 16px;box-shadow:0 30px 60px -30px rgba(0,0,0,.55);margin-bottom:clamp(24px,3vw,40px)}
+.kick{color:#A8D4B3;font-size:14px;font-weight:500;margin:0 0 12px}
+.hero h1{color:#fff;font-size:clamp(36px,3.8vw,52px);font-weight:300;line-height:1.15;letter-spacing:-.005em}
+.tag{color:#E9F4EA;font-size:17px;line-height:1.55;margin:14px 0 20px;max-width:46ch}
+.hfacts{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;margin:0 0 22px;border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.hfacts div{padding:0 22px;border-left:1px solid rgba(255,255,255,.2)}.hfacts div:first-child{padding-left:0;border-left:0}
+.hfacts dt{font-size:13px;color:#A8D4B3}.hfacts dd{margin:3px 0 0;font-size:16px;font-weight:500;color:#fff;white-space:nowrap}
+.hero .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.hero .tlink{color:#fff}.hero .tlink .arr{color:#88C697}
+.proof{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px;color:#E9F4EA;font-size:15px}.proof li{display:flex;align-items:center;gap:8px}.proof svg{width:20px;height:20px;color:#88C697;flex:none}
+.ftitle{font-size:20px;font-weight:500;color:var(--ink);line-height:1.3;margin:0 0 14px}
+.fhead{font-size:13px;font-weight:500;color:#00684B;margin:0 0 10px;display:flex;align-items:center;gap:8px}.fhead::before{content:"";width:8px;height:8px;border-radius:50%;background:#00684B;box-shadow:0 0 0 4px #C6E1C8}
+.hform .f{margin-bottom:8px;gap:3px}.hform .f input,.hform .f select{min-height:40px}.hform .f label{font-size:13px}.hform .seg{margin-bottom:12px}.hform .seg span{min-height:36px}.hform .chk{margin:4px 0 10px;font-size:12.5px}.hform .btn[type=submit]{min-height:48px}.hform .err{margin:0 0 6px}
+@media(max-width:1100px){.hfacts{grid-template-columns:repeat(2,auto);row-gap:12px}.hfacts div:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:980px){.hin{grid-template-columns:1fr;grid-template-areas:"txt" "form" "ban";padding:24px 20px 0}.hform{margin:20px 0 0}.hero .ctas{display:none}.hban{margin-top:20px}}
+
+/* pale green tab bar, sticky */
+.subnav{position:sticky;top:0;z-index:20;background:var(--sub);border-bottom:1px solid #D7EAD9}
+.subnav .in{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:0 40px}
+.subnav nav{display:flex;gap:28px;overflow-x:auto;flex:1;scrollbar-width:none}.subnav nav::-webkit-scrollbar{display:none}
+.subnav a.l{flex:none;padding:18px 0 15px;font-weight:500;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}
+.subnav a.l:hover{color:#00684B}.subnav a.l.on{color:#00684B;border-bottom-color:#00684B}
+.subnav .btn{min-height:40px;padding:0 16px;font-size:15px;flex:none}
+@media(max-width:760px){.subnav .in{padding:0 16px}.subnav .btn{display:none}}
+
+/* single column of content cards */
+.layout{padding:48px 40px 8px}
+@media(max-width:1040px){.layout{padding:28px 20px 4px}}
+.card{background:#fff;border-radius:12px;box-shadow:var(--sh);padding:48px;margin:0 0 28px}
+.card.two{display:grid;grid-template-columns:minmax(0,.34fr) minmax(0,.66fr);gap:20px 56px}
+.eye{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:#00684B;margin:0 0 12px}.eye::before{content:"";width:24px;height:2px;background:#00684B}
+.card h3{font-size:clamp(24px,2.2vw,30px);font-weight:400;line-height:1.3}
+.card .lede{font-size:18px;line-height:1.6;color:var(--ink)}
+.card p{color:var(--body)}
+.sech{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px;margin:20px 0 20px}.sech h2{font-size:32px;font-weight:400;line-height:1.4}
+@media(max-width:760px){.card.two{grid-template-columns:1fr}.card{padding:28px 20px}.sech h2{font-size:28px}}
+
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 28px}
+.stats div{border-top:3px solid #00684B;padding-top:14px}
+.stats .n{font-size:44px;font-weight:300;color:#00684B;line-height:1.05}.stats b{display:block;color:var(--ink);font-weight:500;margin:8px 0 4px}.stats span{font-size:15px;color:var(--body);line-height:1.5}
+
+.olist{list-style:none;margin:0;padding:0}
+.olist li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 14px;padding:16px 0;border-top:1px solid var(--line)}.olist li:first-child{border-top:0;padding-top:0}
+.olist svg{width:26px;height:26px;color:#00684B;grid-row:span 2;margin-top:1px}.olist b{color:var(--ink);font-weight:500;font-size:17px}.olist span{color:var(--body)}
+
+.acc{border-bottom:1px solid var(--line)}
+.acc details{border-top:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 28px;gap:12px;align-items:center;padding:16px 0}
+.acc summary::-webkit-details-marker{display:none}
+.acc .wk{display:block;font-size:13px;font-weight:500;color:#00684B;margin-bottom:2px}.acc .t{font-size:17px;font-weight:500;color:var(--ink);line-height:1.35}
+.acc .pm{position:relative;width:20px;height:20px;justify-self:end}.acc .pm::before,.acc .pm::after{content:"";position:absolute;left:0;top:9px;width:20px;height:2px;background:var(--ink);transition:transform .2s}.acc .pm::after{transform:rotate(90deg)}
+.acc details[open] .pm::after{transform:rotate(0)}
+.acc ul{margin:0 0 18px;padding-left:20px;color:var(--body)}.acc li{margin:4px 0}.acc details p{margin:0 0 18px}
+.acc .ex{font-size:14px;color:var(--mut)}
+.note{font-size:14px;color:var(--mut);margin:14px 0 0}
+
+.learn{list-style:none;margin:0;padding:0}
+.learn li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 18px;padding:18px 0;border-top:1px solid var(--line)}.learn li:first-child{border-top:0;padding-top:4px}
+.learn .ic{width:56px;height:56px;border-radius:50%;border:1.5px solid #88C697;color:#00684B;display:flex;align-items:center;justify-content:center;grid-row:span 2}.learn .ic svg{width:28px;height:28px}
+.learn h4{font-size:18px;font-weight:500}.learn p{margin:0}
+.phtitle{font-size:18px;font-weight:500;margin:26px 0 12px}
+.phases{list-style:none;margin:0;padding:0;counter-reset:p;display:grid;gap:10px}
+.phases li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:2px 14px;background:#F5F7F7;border-radius:8px;padding:16px 18px}
+.phases li::before{counter-increment:p;content:counter(p);width:32px;height:32px;border-radius:50%;background:#00684B;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:500;font-size:15px;grid-row:span 2}
+.phases strong{display:block;color:var(--ink);font-weight:500}.phases span{font-size:15px;color:var(--body);line-height:1.5}
+
+.vid{position:relative;margin:0 0 20px;border-radius:8px;overflow:hidden;aspect-ratio:974/548;background:#000}
+.yt{position:absolute;inset:0;display:block}.yt img{width:100%;height:100%;object-fit:contain;display:block}
+.yt::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,30,30,.6),transparent 50%)}
+.yt .play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:#fff;box-shadow:0 0 0 8px rgba(255,255,255,.25);z-index:1}
+.yt .play::before{content:"";position:absolute;left:27px;top:21px;border-left:19px solid #00684B;border-top:13px solid transparent;border-bottom:13px solid transparent}
+.yt .vl{position:absolute;left:18px;right:18px;bottom:14px;z-index:1;color:#fff;font-weight:500}
+
+.whoph{width:100%;max-width:220px;aspect-ratio:1;border-radius:50%;overflow:hidden;margin-top:24px;box-shadow:0 0 0 6px #fff,0 0 0 7.5px #88C697}.whoph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.plist{list-style:none;margin:0;padding:0}.plist li{padding:16px 0;border-top:1px solid var(--line)}.plist li:first-child{border-top:0;padding-top:0}.plist b{display:block;color:var(--ink);font-weight:500;font-size:17px;margin-bottom:4px}.plist span{color:var(--body)}
+@media(max-width:700px){.whoph{max-width:180px}}
+
+.certph{aspect-ratio:1684/1191;border-radius:8px;border:2px dashed #88C697;background:#F5F7F7;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;margin-top:20px}
+.certph b{color:#00684B;font-weight:500;font-size:18px}.certph span{font-size:14px;color:var(--body)}
+.capt{font-size:13px;color:var(--mut);margin:10px 0 0}
+
+.fac{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-bottom:28px}
+.fc{background:#fff;border-radius:12px;box-shadow:var(--sh);padding:32px 28px}
+.fc .ph{width:132px;height:132px;border-radius:50%;overflow:hidden;margin:6px auto 18px;background:#E9F4EA;box-shadow:0 0 0 6px #fff,0 0 0 7.5px #88C697}.fc .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.fc .nm,.fc .ttl,.fc .role{text-align:center}
+.fc .role{display:table;margin:0 auto 8px;font-size:12px;font-weight:500;color:#00684B;background:#E9F4EA;border-radius:999px;padding:3px 10px}
+.fc .nm{font-weight:700;color:var(--ink);margin:0}.fc .ttl{font-size:13px;line-height:1.45;color:var(--mut);margin:4px 0 16px}
+.fc .bio{font-size:14px;line-height:1.6;color:var(--body);border-top:1px solid var(--line);padding-top:14px;margin:0}
+
+.tcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;margin-bottom:40px}
+.tc{background:#fff;border-radius:12px;box-shadow:var(--sh);overflow:hidden;display:flex;flex-direction:column}
+.tc .img{aspect-ratio:16/10;overflow:hidden;background:#E9F4EA}.tc .img img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
+.tc .b{padding:20px 22px 24px}.tc h4{font-size:24px;font-weight:500;line-height:1.25}.tc .r{font-size:13px;color:var(--mut);margin:6px 0 4px}.tc .att{font-size:13px;color:var(--mut);margin:0 0 14px}.tc .att a{color:#00684B;text-decoration:none}
+.tc blockquote{margin:0;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;color:var(--body);font-size:16px;line-height:1.55}
+.tc blockquote::before{content:"\201C";font-size:54px;line-height:.9;color:#F28B32;font-weight:700}
+.tc.v .vid{margin:0;border-radius:0}
+.tcards.one{grid-template-columns:1fr}
+.tc.tw{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr)}
+.tc.tw .img{aspect-ratio:auto;position:relative;min-height:320px}.tc.tw .img img{position:absolute;inset:0;width:100%;height:100%}
+.tc.tw .b{padding:40px 48px;display:flex;flex-direction:column;justify-content:center}
+.tc.tw blockquote{order:-1;grid-template-columns:44px minmax(0,1fr);font-size:clamp(22px,2.2vw,28px);font-weight:300;line-height:1.4;color:var(--ink);margin-bottom:26px}
+.tc.tw blockquote::before{font-size:80px}
+.tc.tw h4{font-size:20px}
+@media(max-width:760px){.tc.tw{grid-template-columns:1fr}.tc.tw .img{min-height:0;aspect-ratio:16/10}.tc.tw .img img{position:static}.tc.tw .b{padding:24px 22px 28px}}
+.tc.v .b h4{font-size:18px}
+
+/* charcoal dates and fees band, as on INSEAD's page */
+.inv{background:radial-gradient(120% 140% at 85% 10%,#686E71 0%,#3C4448 38%,#1C2629 80%);color:#fff;padding:56px 40px;margin:28px 0 0;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:40px;align-items:center}
+.inv h2{color:#fff;font-size:32px;font-weight:400;line-height:1.35}
+.inv h3{color:#fff;font-size:18px;font-weight:700;margin:28px 0 16px}
+.pref{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pref div{border-left:1px solid rgba(255,255,255,.35);padding-left:18px}.pref div:first-child{border-left:0;padding-left:0}
+.pref b{display:block;color:#fff;font-size:22px;font-weight:400;line-height:1.3;margin-bottom:6px}.pref span{color:#A8D4B3;font-size:14px;line-height:1.5}
+.inv .tlink{color:#fff;margin-top:28px}.inv .tlink .arr{color:#88C697}
+.sess{background:#fff;color:var(--body);border-radius:12px;padding:8px 24px 24px}
+.sess dl{margin:0}.sess div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.sess dt{color:var(--mut);font-size:15px}.sess dd{margin:0;color:var(--ink);font-weight:500;text-align:right}
+.sess dd small{display:block;font-weight:400;color:#00684B;font-size:13px}
+.sess .btn{width:100%;margin-top:18px}.sess .tlink{color:var(--ink);margin:0}.sess .tlink .arr{color:#00684B}.sess .links{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:15px}
+.sess .fnote{font-size:12px;color:var(--mut);margin:12px 0 0}
+@media(max-width:980px){.inv{grid-template-columns:1fr;padding:36px 20px}}
+@media(max-width:600px){.pref{grid-template-columns:1fr}.pref div{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.3);padding-top:14px}.pref div:first-child{border-top:0;padding-top:0}}
+
+.wide{padding:40px}
+@media(max-width:1040px){.wide{padding:24px 20px}}
+.faqc h2{font-size:32px;font-weight:400;line-height:1.4;margin-bottom:12px}
+
+/* green gradient enquiry band */
+.enq{background:linear-gradient(199deg,#00895F -120%,#005548 97%);color:#fff;padding:56px 20px;text-align:center;position:relative;overflow:hidden}
+.enq::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 14px);pointer-events:none}
+.enq>*{position:relative}
+.enq h2{color:#fff;font-size:32px;font-weight:400}.enq p{color:#fff;margin:12px auto 24px;max-width:60ch}
+.enq .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+
+.foot{background:#fff;border-top:1px solid var(--line);color:#55595B}
+.foot .in{max-width:1200px;margin:0 auto;padding:36px 40px 44px;display:flex;flex-wrap:wrap;gap:24px 56px;align-items:flex-start;justify-content:space-between}
+.foot .logos{display:flex;align-items:center;gap:28px}.foot .logos img:first-child{height:68px;width:auto}.foot .logos img:last-child{height:28px;width:auto}
+.foot p{font-size:14px;line-height:1.55;max-width:58ch;margin:0 0 8px}
+.mbar{display:none}
+@media(max-width:760px){.mbar{display:grid;grid-template-columns:1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px -16px rgba(0,0,0,.25)}.mbar .btn{min-height:46px;padding:0 10px;font-size:15px}body{padding-bottom:72px}.foot .in{padding:28px 20px 36px}}
+
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;background:#E7F1ED;border-radius:10px;padding:4px;margin-bottom:18px}
+.seg label{position:relative}.seg input{position:absolute;opacity:0;inset:0}.seg span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:40px;padding:6px 8px;border-radius:8px;font-size:14px;line-height:1.25;cursor:pointer;color:#3C4448}
+.seg input:checked+span{background:#00684B;color:#fff;font-weight:500}.seg input:focus-visible+span{outline:3px solid #57AF80}
+.f{display:grid;gap:4px;margin-bottom:12px}.f label{font-size:14px;font-weight:500;color:var(--ink)}
+.f input,.f select{font:16px Roboto,sans-serif;min-height:44px;padding:0 12px;border:1px solid #80878B;border-radius:8px;background:#fff;color:var(--ink);width:100%}
+.f input:hover,.f select:hover{border-color:#3C4448}.f input:focus,.f select:focus{border-color:#00684B;box-shadow:0 0 0 3px #C6E1C8;outline:none}
+.ph-row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.45;color:#55595B;margin:4px 0 14px}.chk input{width:18px;height:18px;margin-top:1px;accent-color:#00684B;flex:none}
+.err{color:#901526;font-size:14px;min-height:1em;margin:0 0 8px}
+.lead .btn[type=submit]{width:100%}.note2{font-size:12px;color:var(--mut);margin:10px 0 0}
+.thanks h3{font-size:22px;color:#00684B;margin-bottom:8px}
+
+.modal{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:20px;background:rgba(0,40,40,.62);backdrop-filter:blur(4px);opacity:0;transition:opacity .2s}
+.modal[hidden]{display:none}.modal.on{opacity:1}
+.dlg{position:relative;width:min(100%,460px);max-height:calc(100vh - 40px);overflow:auto;background:var(--card);color:var(--ink);border-radius:22px;padding:clamp(22px,3vw,32px);box-shadow:0 40px 90px -30px rgba(0,0,0,.6);transform:translateY(12px);transition:transform .25s}
+.modal.on .dlg{transform:none}
+.dlg h2{font-size:24px;color:var(--g);margin:0 44px 6px 0}.dlg .sub{color:var(--mut);font-size:15px;margin:0 0 18px}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:var(--tint);color:var(--ink);font:400 26px/1 Roboto,sans-serif;cursor:pointer}
+.x:hover{background:var(--tint2)}
+body.locked{overflow:hidden}
+@media(max-width:600px){.modal{place-items:end stretch;padding:0}.dlg{width:100%;max-height:92vh;border-radius:22px 22px 0 0}}
+</style>
+</head>
+<body style="--hb:#014844">
+<div class="pv" role="note"><div class="in"><b>Preview copy</b><span>Internal prototype for review only. This is not a live page: content, dates and fees may change, and the form does not submit anywhere.</span></div></div>
+<header class="top"><div class="in">
+  <img class="insead" src="assets/insead-ee-logo.png" alt="INSEAD Executive Education" width="560" height="290">
+  <div class="partner"><span>Marketing partner<br>in India</span><img src="assets/timespro-logo-dark.png" alt="TimesPro" width="779" height="376"></div>
+</div></header>
+<section class="hero" aria-labelledby="h1"><div class="hin">
+  <div class="htxt">
+    <p class="kick">INSEAD Executive Education · Online programme</p>
+    <h1 id="h1">Transforming Your Business with AI</h1>
+    <p class="tag">Gain the knowledge and hands-on skills to lead and sustain AI-powered transformation in your organisation.</p>
+    <dl class="hfacts"><div><dt>Starts</dt><dd>1 March 2027</dd></div><div><dt>Duration</dt><dd>5 content weeks</dd></div><div><dt>Fee</dt><dd>€2,100</dd></div><div><dt>Applications close</dt><dd>25 February 2027</dd></div></dl>
+    <div class="ctas"><a class="btn white" href="#enquire" data-intent="brochure">Download brochure <svg class="arr" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 1v10M3 7l4 4 4-4M1 15h12"/></svg></a></div>
+    <ul class="proof"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.2 3 3 6-6.4"/></svg>Taught by INSEAD faculty</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.2 3 3 6-6.4"/></svg>Learning coach support</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.2 3 3 6-6.4"/></svg>INSEAD Certificate of Completion</li></ul>
+  </div>
+  <img class="hban" src="assets/hero-banner.jpg" alt="INSEAD Transforming Your Business with AI banner: a smiling professional framed by INSEAD circles" width="1280" height="400">
+  <div class="hform" id="heroform" role="region" aria-label="Download the brochure">
+    <p class="fhead">Next batch starts 1 March 2027</p>
+    <h2 class="ftitle">Download the programme brochure</h2>
+    <form class="lead" id="h-lead" novalidate>
+        <input type="radio" name="h-intent" value="brochure" checked hidden>
+        <div class="f"><label for="h-nm">Full name</label><input id="h-nm" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="h-em">Email address</label><input id="h-em" name="email" type="email" autocomplete="email" required></div>
+        <div class="f"><label for="h-mb">Mobile number</label><div class="ph-row"><input value="+91" aria-label="Country code" readonly tabindex="-1"><input id="h-mb" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" required></div></div>
+        <div class="f"><label for="h-ct">City</label><input id="h-ct" name="city" autocomplete="address-level2" required></div>
+        <div class="f"><label for="h-ex">Total work experience</label><select id="h-ex" name="exp" required><option value="">Select</option><option>0–5 years</option><option>5–10 years</option><option>10–15 years</option><option>15+ years</option></select></div>
+        <label class="chk"><input type="checkbox" id="h-ok" required><span>I agree to be contacted by TimesPro about INSEAD Transforming Your Business with AI by phone, email or WhatsApp.</span></label>
+        <p class="err" role="alert"></p>
+        <button class="btn" type="submit">Download brochure</button>
+        <p class="note2">Prototype form: submissions are not sent anywhere.</p>
+      </form>
+      <div class="thanks" hidden><h3>Thank you</h3><p class="tymsg"></p><button class="btn ghost again" type="button">Send another enquiry</button></div>
+  </div>
+</div></section>
+<div class="subnav"><div class="in">
+  <nav aria-label="On this page"><a class="l" href="#overview">Overview</a><a class="l" href="#key-outcomes">Outcomes</a><a class="l" href="#curriculum">Curriculum</a><a class="l" href="#faculty">Faculty</a><a class="l" href="#participant-stories">Participants</a><a class="l" href="#schedule">Dates and fees</a><a class="l" href="#faqs">FAQs</a></nav>
+  <a class="btn" href="#enquire" data-intent="brochure">Download brochure</a>
+</div></div>
+<div class="shell">
+<div class="layout">
+<main>
+<section class="card two" id="overview"><div><p class="eye">Overview</p><h3>Succeeding with AI is a leadership decision.</h3></div><div><p class="lede">Transforming Your Business with AI is built for executives and decision makers, including non-technical leaders who are new to AI. Over five weeks, you move from taking stock of AI and shaping your strategy to building an AI-driven organisation, understanding generative AI, designing AI responsibly and organising for the age of algorithms.</p><p class="">You build a foundation in key technical principles and see how technology, organisational strategy and culture must align for lasting impact. Learning is online and cohort-based, with real-world case studies, hands-on exercises and an Action Learning Project (ALP) supported by a learning coach and peer feedback. You earn an official INSEAD Certificate of Completion.</p></div></section><section class="card two" id="at-a-glance"><div><p class="eye">At a glance</p><h3>The programme in numbers</h3></div><div><div class="stats"><div><div class="n">5</div><b>Content weeks</b><span>From AI strategy and governance to generative AI and organising in the age of algorithms</span></div><div><div class="n">4–6</div><b>Hours a week</b><span>Learn at your own pace within each week, with new content released every Friday</span></div><div><div class="n">0</div><b>Advanced coding skills needed</b><span>Week five covers zero-coding analytics for managerial decision-making</span></div><div><div class="n">1 of 3</div><b>Towards an INSEAD Online Certificate</b><span>Qualifies for the INSEAD Online Certificate: Leading in a Transforming World</span></div></div></div></section><section class="card two" id="key-outcomes"><div><p class="eye">Outcomes</p><h3>Key outcomes for AI-ready leaders</h3></div><div><ul class="olist"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.2 3 3 6-6.4"/></svg><b>An AI strategy tied to business goals</b><span>Separate AI myths from real capabilities, spot value creation opportunities and design an AI strategy aligned with your organisation's goals.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.2 3 3 6-6.4"/></svg><b>Governance that enables growth</b><span>Understand AI maturity and use governance to manage risk and enable responsible growth.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.2 3 3 6-6.4"/></svg><b>Generative AI, demystified</b><span>Grasp core generative AI concepts, its risks and mitigations such as guardrails.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.2 3 3 6-6.4"/></svg><b>A persuasive, balanced business case</b><span>Build a business case for AI initiatives and weigh trade-offs between accuracy, interpretability, fairness and privacy.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.2 3 3 6-6.4"/></svg><b>Organise for the age of algorithms</b><span>Lead human-centric, data-informed decisions as AI reshapes management, skills and hierarchy.</span></li></ul></div></section><section class="card two" id="curriculum"><div><p class="eye">Curriculum</p><h3>Week by week</h3></div><div><p>Five content weeks that take you from the AI big picture to the human side of an algorithmic organisation. Launch week opens the programme, and your ALP synthesis and peer review close it.</p><div class="acc"><details><summary><span><span class="wk">Launch week</span><span class="t">Orientation</span></span><span class="pm" aria-hidden="true"></span></summary><p>Get to know the learning platform and start networking with your cohort. On some programmes you may also connect with your learning coach.</p></details><details open><summary><span><span class="wk">Week 1</span><span class="t">Taking Stock of AI – The Broader Picture and Your AI Strategy</span></span><span class="pm" aria-hidden="true"></span></summary><ul><li>Identify and address common AI misconceptions to build a well-rounded understanding of its current capabilities.</li><li>Explore key AI domains essential for navigating the evolving AI landscape.</li><li>Understand AI value creation opportunities and how to build and manage an AI portfolio.</li><li>Design an AI strategy aligned with business goals, including methods to quantify its business value.</li></ul></details><details><summary><span><span class="wk">Week 2</span><span class="t">Building an AI-driven Organisation – Strategy Execution, Risks and Governance</span></span><span class="pm" aria-hidden="true"></span></summary><ul><li>Analyse organisational challenges in adopting and integrating AI solutions.</li><li>Explore AI maturity stages and the opportunities and obstacles organisations face.</li><li>Understand the importance of AI governance in managing risks, supporting strategy and ensuring responsible growth.</li><li>Discover practical tools, levers and best practices to guide decisions throughout your organisation's AI journey.</li></ul></details><details><summary><span><span class="wk">Week 3</span><span class="t">The Generative AI Revolution – Deep Learning, Innovation, Risks</span></span><span class="pm" aria-hidden="true"></span></summary><ul><li>Learn core deep learning concepts in generative AI, including neural networks, embeddings and attention mechanisms.</li><li>Explore the generative AI product lifecycle and how it differs from traditional AI.</li><li>Assess risks such as hallucinations and review mitigation strategies like retrieval-augmented generation, reinforcement learning from human feedback and guardrails.</li><li>Examine emerging generative AI applications, including agentic systems and synthetic personas.</li></ul></details><details><summary><span><span class="wk">Week 4</span><span class="t">Designing AI – Navigating Key Trade-offs</span></span><span class="pm" aria-hidden="true"></span></summary><ul><li>Build a persuasive business case for AI initiatives.</li><li>Understand and manage trade-offs in AI design, including accuracy, interpretability, fairness and privacy.</li><li>Examine real-world fairness and privacy challenges, and explore solutions such as differential privacy.</li><li>Evaluate whether to implement AI internally or outsource it.</li></ul></details><details><summary><span><span class="wk">Week 5</span><span class="t">Organising in the Age of Algorithms</span></span><span class="pm" aria-hidden="true"></span></summary><ul><li>Discover the different ways AI technology transforms management.</li><li>Improve managerial decision-making with zero-coding analytics that do not require advanced programming or coding skills.</li><li>Analyse the impact evolving AI technologies have, and will have, on human skills and capabilities.</li><li>Explore how AI is likely to reshape organisational hierarchy, today and in the future.</li><li>Learn how human-centric organisations will thrive in the age of algorithms.</li></ul></details><details><summary><span><span class="wk">After the content weeks</span><span class="t">Synthesis and peer review</span></span><span class="pm" aria-hidden="true"></span></summary><p>Consolidate your insights into strategic recommendations, submit your ALP for peer review and give feedback on four peer submissions. The batch closes on 7 April 2027.</p></details></div><p class="note">Courses are subject to change.</p><p style="margin:18px 0 0"><a class="glink" href="#enquire" data-intent="brochure">Download the detailed syllabus and brochure <svg class="arr" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 6h13M9 1l5 5-5 5"/></svg></a></p></div></section><section class="card two" id="learning-experience"><div><p class="eye">How you learn</p><h3>Online, cohort-based and coached</h3></div><div><figure class="vid"><a class="yt" href="https://www.youtube.com/watch?v=_JTJN2nGwIk" target="_blank" rel="noopener" aria-label="INSEAD Transforming Your Business with AI programme video (opens YouTube)"><img src="assets/programme-video-thumb.jpg" alt="" width="974" height="548"><span class="play"></span><span class="vl">Watch the programme video</span></a></figure><p>Real-world cases, hands-on exercises and a coach-guided Action Learning Project that turns what you learn into recommendations for your own organisation.</p><ul class="learn"><li><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="16" cy="16" r="12"/><circle cx="16" cy="16" r="7"/><circle cx="16" cy="16" r="2.2"/></svg></span><h4>Cases and hands-on exercises</h4><p>INSEAD faculty teach through real-world case studies and exercises that translate complex AI concepts into practical business choices.</p></li><li><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h15a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><path d="M24 12h4a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-1v4l-5-4h-6"/></svg></span><h4>No coding needed</h4><p>Week five shows you how to improve managerial decisions with analytics that need no advanced programming or coding skills.</p></li><li><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="14" cy="18" r="10"/><circle cx="14" cy="18" r="5"/><path d="M14 18 27 5M22 5h5v5"/></svg></span><h4>Action Learning Project</h4><p>With your learning coach, you scope an AI challenge in your organisation and build strategic recommendations week by week.</p></li><li><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 26C6 14 13 6 27 5c0 14-8 21-19 21Z"/><path d="M6 26 18 14"/></svg></span><h4>Peer review</h4><p>Exchange feedback with your cohort and review four peer submissions in the final week.</p></li></ul></div></section><section class="card two" id="who-should-attend"><div><p class="eye">Who should attend</p><h3>Who should attend</h3><div class="whoph"><img src="assets/participant.jpg" alt="A participant wearing an INSEAD lanyard during a session" width="560" height="560"></div></div><div><p>AI transformation needs many kinds of leaders. Transforming Your Business with AI is designed for:</p><ul class="plist"><li><b>Executives across industries</b><span>Build the knowledge and capabilities to make your organisation AI-capable and ready to thrive in a digital world.</span></li><li><b>Decision makers</b><span>Accelerate your strategic, leadership and innovation capabilities in the age of AI.</span></li><li><b>Non-technical leaders</b><span>Understand key generative AI concepts and their value creation opportunities for business goals.</span></li><li><b>Business leaders and senior managers</b><span>Implement AI-driven transformation strategies as a senior technology or functional leader.</span></li><li><b>Strategic innovators</b><span>Integrate generative AI across marketing, HR and finance to enhance customer experience and deliver actionable insights.</span></li><li><b>Advisors, consultants and investors</b><span>Guide organisations through AI adoption, governance and strategic transformation, and scale initiatives responsibly.</span></li></ul></div></section><section class="card two" id="credential"><div><p class="eye">Certificate</p><h3>An official INSEAD certificate</h3></div><div><ul class="olist"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.2 3 3 6-6.4"/></svg><b>Official INSEAD Certificate of Completion</b><span>Awarded when you complete all programme activities with satisfactory grades on the final assignment, ready to showcase on your LinkedIn profile.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.2 3 3 6-6.4"/></svg><b>A step towards the INSEAD Online Certificate</b><span>Transforming Your Business with AI qualifies for the INSEAD Online Certificate: Leading in a Transforming World, earned by completing three INSEAD online programmes within two years.</span></li></ul><div class="certph" role="img" aria-label="Placeholder for the sample INSEAD certificate"><b>Sample INSEAD certificate</b><span>Image to be added once INSEAD shares the sample file for Transforming Your Business with AI.</span></div><p class="capt">All certificate images are for illustrative purposes only and may be subject to change.</p></div></section><section id="faculty"><div class="sech"><h2>Meet the faculty</h2></div><div class="fac"><article class="fc"><div class="ph"><img src="assets/theodoros-evgeniou.jpg" alt="Theodoros Evgeniou" width="678" height="700"></div><span class="role">Programme Director</span><p class="nm">Theodoros Evgeniou</p><p class="ttl">Professor of Technology and Business, INSEAD</p><p class="bio">Theodoros Evgeniou has worked on machine learning and AI for almost 30 years, from AI for better business decisions to AI risks and regulation. He has been a member of the OECD Network of Experts on AI and a World Economic Forum Academic Partner for AI, and holds four degrees from MIT.</p></article><article class="fc"><div class="ph"><img src="assets/phanish-puranam.jpg" alt="Phanish Puranam" width="330" height="330"></div><span class="role">Faculty</span><p class="nm">Phanish Puranam</p><p class="ttl">Professor of Strategy<br>The Roland Berger Chaired Professor of Strategy and Organisation Design, INSEAD</p><p class="bio">Phanish Puranam studies how organisations work and how intelligent algorithms relate to them as tools, teammates and templates for organising. His latest book, <i>re-Humanize</i>, explores what the organisations of the future might look like, and he founded and co-directs the AI for Business programme at INSEAD.</p></article><article class="fc"><div class="ph"><img src="assets/ville-satopaa.jpg" alt="Ville Satopaa" width="467" height="700"></div><span class="role">Faculty</span><p class="nm">Ville Satopaa</p><p class="ttl">Associate Professor of Technology and Operations Management, INSEAD</p><p class="bio">Ville Satopaa studies the collective intelligence of humans and AI in forecasting and decision-making, and was named to the Thinkers50 Radar Class of 2024. He co-developed the online course Transforming Business with Artificial Intelligence and holds a PhD in Statistics from the Wharton School.</p></article></div></section><section id="participant-stories"><div class="sech"><h2>Hear from participants</h2><a class="tlink" href="https://www.insead.edu/executive-education/open-online-programmes/transform-business-ai/testimonials" target="_blank" rel="noopener">More stories on insead.edu <svg class="arr" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 6h13M9 1l5 5-5 5"/></svg></a></div>
+<div class="tcards one"><article class="tc tw"><div class="img"><img src="assets/annette-saller.jpg" alt="Annette Saller" width="300" height="300"></div><div class="b"><h4>Annette Saller</h4><p class="r">Director Program Management – Business Transformation</p><p class="att">Attended: <a href="https://www.insead.edu/executive-education/open-online-programmes/transform-business-ai/testimonials" target="_blank" rel="noopener">Transforming Your Business with AI</a></p><blockquote>…the opportunity to connect with peers from around the world and different businesses…</blockquote></div></article></div></section><section id="faculty-insights"><div class="sech"><h2>Ideas from the faculty</h2></div><div class="tcards"><article class="tc v"><figure class="vid"><a class="yt" href="https://www.youtube.com/watch?v=eTEv-lZhnhg" target="_blank" rel="noopener" aria-label="Take Advantage of AI (opens YouTube)"><img src="assets/insight-take-advantage-of-ai.jpg" alt=""><span class="play"></span></a></figure><div class="b"><h4>Take Advantage of AI</h4><p class="r">INSEAD Executive Education video</p></div></article><article class="tc v"><figure class="vid"><a class="yt" href="https://www.youtube.com/watch?v=vaTKbfkOu3A" target="_blank" rel="noopener" aria-label="AI: Is Data Enough? (opens YouTube)"><img src="assets/insight-ai-is-data-enough.jpg" alt=""><span class="play"></span></a></figure><div class="b"><h4>AI: Is Data Enough?</h4><p class="r">INSEAD Executive Education video</p></div></article></div></section></main>
+</div>
+<section class="inv" id="schedule">
+  <div>
+    <h2>Batch dates and fees</h2>
+    <h3>Ways to invest</h3>
+    <div class="pref"><div><b>EMI options</b><span>EMI options are available on the programme fee.</span></div><div><b>Nominating a team?</b><span>Group enrolments and cohort support are available through TimesPro for colleagues joining together.</span></div></div>
+  </div>
+  <div class="sess"><dl>
+    <div><dt>Programme starts</dt><dd>1 March 2027</dd></div>
+    <div><dt>Batch ends</dt><dd>7 April 2027</dd></div>
+    <div><dt>Duration</dt><dd>5 content weeks</dd></div>
+    <div><dt>Format</dt><dd>Online, cohort-based</dd></div>
+    <div><dt>Fee</dt><dd>€2,100<small>EMI options available</small></dd></div>
+    <div><dt>Application deadline</dt><dd>25 February 2027</dd></div>
+  </dl>
+  <a class="btn" href="#enquire" data-intent="brochure">Download brochure <svg class="arr" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 1v10M3 7l4 4 4-4M1 15h12"/></svg></a>
+  <p class="fnote">Fee subject to change.</p></div>
+</section>
+<div class="wide"><section class="card faqc" id="faqs" style="margin:0"><h2>Frequently asked questions</h2><div class="acc"><details open><summary><span class="t">How long is Transforming Your Business with AI?</span><span class="pm" aria-hidden="true"></span></summary><p>The programme has five weeks of content, starting with launch week on 1 March 2027. After the content weeks, you finalise your Action Learning Project and complete peer reviews. The batch runs until 7 April 2027.</p></details><details><summary><span class="t">Do I need a technical or coding background?</span><span class="pm" aria-hidden="true"></span></summary><p>No. The programme welcomes non-technical leaders, and week five covers decision-making with zero-coding analytics that do not require advanced programming skills.</p></details><details><summary><span class="t">Who should apply for this programme?</span><span class="pm" aria-hidden="true"></span></summary><p>The programme is designed for executives, decision makers, non-technical leaders new to AI, senior business and technology leaders, strategic innovators, and advisors, consultants and investors guiding AI adoption.</p></details><details><summary><span class="t">Are the sessions live or recorded?</span><span class="pm" aria-hidden="true"></span></summary><p>Learning is online and cohort-based, so there are no fixed class timings. New content is released every Friday and you have two weeks to complete each content week, learning at your own pace within that window.</p></details><details><summary><span class="t">How much time do I need each week?</span><span class="pm" aria-hidden="true"></span></summary><p>Plan for an average of four to six hours a week to view content, complete assignments and join discussions. Your Action Learning Project may need up to two additional hours a week.</p></details><details><summary><span class="t">What certificate will I receive?</span><span class="pm" aria-hidden="true"></span></summary><p>When you complete all programme activities with satisfactory grades on the final assignment, you receive an official Certificate of Completion from INSEAD. Transforming Your Business with AI also qualifies for the INSEAD Online Certificate: Leading in a Transforming World.</p></details><details><summary><span class="t">What is the programme fee?</span><span class="pm" aria-hidden="true"></span></summary><p>The programme fee is €2,100, and EMI options are available. Fee subject to change.</p></details><details><summary><span class="t">How do I apply?</span><span class="pm" aria-hidden="true"></span></summary><p>Download the brochure and a TimesPro Programme Advisor will guide you through the application, credential submission and fee payment. Applications close on 25 February 2027.</p></details></div></section></div>
+</div>
+<section class="enq" id="enquire">
+  <h2>Ready to lead AI-powered transformation in your organisation?</h2>
+  <p>Get the full curriculum, weekly schedule, faculty and fee details in the programme brochure.</p>
+  <div class="ctas"><a class="btn white" href="#enquire" data-intent="brochure">Download brochure <svg class="arr" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 1v10M3 7l4 4 4-4M1 15h12"/></svg></a></div>
+</section>
+<div class="modal" id="modal" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="x" type="button" aria-label="Close">×</button>
+    <h2 id="m-title">Download the brochure</h2>
+    <p class="sub">Share your details and we'll send the Transforming Your Business with AI brochure to your inbox.</p>
+    <form class="lead" id="m-lead" novalidate>
+        <input type="radio" name="m-intent" value="brochure" checked hidden>
+        <div class="f"><label for="m-nm">Full name</label><input id="m-nm" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="m-em">Email address</label><input id="m-em" name="email" type="email" autocomplete="email" required></div>
+        <div class="f"><label for="m-mb">Mobile number</label><div class="ph-row"><input value="+91" aria-label="Country code" readonly tabindex="-1"><input id="m-mb" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" required></div></div>
+        <div class="f"><label for="m-ct">City</label><input id="m-ct" name="city" autocomplete="address-level2" required></div>
+        <div class="f"><label for="m-ex">Total work experience</label><select id="m-ex" name="exp" required><option value="">Select</option><option>0–5 years</option><option>5–10 years</option><option>10–15 years</option><option>15+ years</option></select></div>
+        <label class="chk"><input type="checkbox" id="m-ok" required><span>I agree to be contacted by TimesPro about INSEAD Transforming Your Business with AI by phone, email or WhatsApp.</span></label>
+        <p class="err" role="alert"></p>
+        <button class="btn" type="submit">Download brochure</button>
+        <p class="note2">Prototype form: submissions are not sent anywhere.</p>
+      </form>
+      <div class="thanks" hidden><h3>Thank you</h3><p class="tymsg"></p><button class="btn ghost again" type="button">Send another enquiry</button></div>
+  </div>
+</div>
+<footer class="foot"><div class="in">
+  <div class="logos"><img src="assets/insead-ee-logo.png" alt="INSEAD Executive Education" width="560" height="290"><img src="assets/timespro-logo-dark.png" alt="TimesPro" width="779" height="376"></div>
+  <div>
+    <p>Transforming Your Business with AI is delivered by INSEAD. Times Professional Learning (TimesPro), part of the Times Group, is INSEAD's marketing partner in India.</p>
+    <p>TimesPro, Opus Park, 5th and 6th Floor, Opp. SEEPZ Main Gate, Plot No. F-21, MIDC Central Road, SEEPZ, Andheri East, Mumbai 400093, India.</p>
+    <p class="pvf"><b>Preview copy.</b> This page is an internal prototype prepared by TimesPro for review. It is not a live page, has not been approved by INSEAD for publication, and its content, dates and fees may change. Form submissions are not collected.</p>
+  </div>
+</div></footer>
+<div class="mbar"><a class="btn" href="#enquire" data-intent="brochure">Download brochure <svg class="arr" viewBox="0 0 14 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 1v10M3 7l4 4 4-4M1 15h12"/></svg></a></div>
+<script>
+{
+  const labels={brochure:'Download brochure',advisor:'Speak to an advisor'};
+  const msgs={brochure:'Your Transforming Your Business with AI brochure is on its way to your inbox.',advisor:'A TimesPro Programme Advisor will call you shortly to discuss Transforming Your Business with AI.'};
+  const titles={brochure:['Download the brochure',"Share your details and we'll send the Transforming Your Business with AI brochure to your inbox."],advisor:['Speak to an advisor','Share your details and a TimesPro Programme Advisor will call you about Transforming Your Business with AI.']};
+  const forms={};
+  const initForm=p=>{
+    const form=document.getElementById(p+'lead'),box=form.parentElement,go=form.querySelector('button[type=submit]'),err=form.querySelector('.err'),ty=box.querySelector('.thanks');
+    const $=id=>document.getElementById(p+id);
+    const setIntent=v=>{const r=form.querySelector(`input[name="${p}intent"][value="${v}"]`);if(r){r.checked=true;go.textContent=labels[v]}};
+    form.addEventListener('change',e=>{if(e.target.name===p+'intent')go.textContent=labels[e.target.value]});
+    form.addEventListener('submit',e=>{
+      e.preventDefault();
+      const nm=$('nm').value.trim(),em=$('em').value.trim(),mb=$('mb').value.replace(/\D/g,''),ex=$('ex').value,ct=$('ct').value.trim(),ok=$('ok').checked;
+      let m='';
+      if(!nm)m='Please enter your full name.';else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em))m='Please enter a valid email address.';else if(!/^[6-9]\d{9}$/.test(mb))m='Please enter a 10-digit Indian mobile number.';else if(!ct)m='Please enter your city.';else if(!ex)m='Please select your total work experience.';else if(!ok)m='Please agree to be contacted so an advisor can reach you.';
+      err.textContent=m;if(m)return;
+      const v=form.querySelector(`input[name="${p}intent"]:checked`).value;ty.querySelector('.tymsg').textContent=msgs[v];form.hidden=true;ty.hidden=false;ty.querySelector('.again').focus();
+    });
+    ty.querySelector('.again').addEventListener('click',()=>{form.reset();setIntent('brochure');err.textContent='';form.hidden=false;ty.hidden=true});
+    const reset=()=>{if(form.hidden){form.reset();form.hidden=false;ty.hidden=true}err.textContent=''};
+    forms[p]={form,setIntent,reset};
+  };
+  initForm('h-');initForm('m-');
+  const modal=document.getElementById('modal'),dlg=modal.querySelector('.dlg');let lastFocus=null;
+  const setModalIntent=v=>{forms['m-'].setIntent(v);document.getElementById('m-title').textContent=titles[v][0];dlg.querySelector('.sub').textContent=titles[v][1]};
+  document.getElementById('m-lead').addEventListener('change',e=>{if(e.target.name==='m-intent')setModalIntent(e.target.value)});
+  const open=v=>{lastFocus=document.activeElement;forms['m-'].reset();setModalIntent(v||'brochure');modal.hidden=false;document.body.classList.add('locked');requestAnimationFrame(()=>modal.classList.add('on'));setTimeout(()=>document.getElementById('m-nm').focus(),60)};
+  const close=()=>{modal.classList.remove('on');document.body.classList.remove('locked');setTimeout(()=>{modal.hidden=true},200);lastFocus&&lastFocus.focus&&lastFocus.focus({preventScroll:true})};
+  document.querySelectorAll('a[data-intent]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.intent)}));
+  modal.querySelector('.x').addEventListener('click',close);
+  modal.addEventListener('mousedown',e=>{if(e.target===modal)close()});
+  document.addEventListener('keydown',e=>{
+    if(modal.hidden)return;
+    if(e.key==='Escape'){close();return}
+    if(e.key==='Tab'){const f=[...dlg.querySelectorAll('button,input:not([readonly]),select,a[href]')].filter(x=>!x.closest('[hidden]'));if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+  });
+  const deck=document.getElementById('deck');
+  if(deck){
+    const cards=[...deck.querySelectorAll('.vid')],dots=[...document.querySelectorAll('#sdots button')];let order=cards.map((_,i)=>i);
+    const render=skip=>{order.forEach((c,i)=>{if(c===skip)return;cards[c].dataset.pos=i;cards[c].inert=i>0});document.getElementById('snum').textContent='0'+(order[0]+1);dots.forEach((d,i)=>d.setAttribute('aria-current',i===order[0]))};
+    const next=()=>{const f=order.shift();order.push(f);cards[f].dataset.pos='out';cards[f].inert=true;render(f);setTimeout(()=>{cards[f].dataset.pos=order.indexOf(f)},380)};
+    const prev=()=>{order.unshift(order.pop());render()};
+    document.getElementById('snext').addEventListener('click',next);document.getElementById('sprev').addEventListener('click',prev);
+    dots.forEach((d,i)=>d.addEventListener('click',()=>{while(order[0]!==i)order.push(order.shift());render()}));
+    let sx=null;deck.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});deck.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)(dx<0?next:prev)();sx=null});
+    render();
+  }
+  const links=[...document.querySelectorAll('.jump nav a')];
+  const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+en.target.id));const a=links.find(l=>l.classList.contains('on'));if(a){const nv=a.parentElement;nv.scrollTo({left:Math.max(0,a.offsetLeft-nv.offsetLeft-24),behavior:'smooth'})}}})},{rootMargin:'-45% 0px -50% 0px'});
+  links.forEach(l=>{const s=document.querySelector(l.getAttribute('href'));s&&io.observe(s)});
+}
+
+{const links=[...document.querySelectorAll('.subnav a.l')];
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+en.target.id));const a=links.find(l=>l.classList.contains('on'));if(a){const nv=a.parentElement;nv.scrollTo({left:Math.max(0,a.offsetLeft-nv.offsetLeft-24),behavior:'smooth'})}}})},{rootMargin:'-40% 0px -55% 0px'});
+links.forEach(l=>{const s=document.querySelector(l.getAttribute('href'));s&&io.observe(s)});}
+</script>
+</body>
+</html>
